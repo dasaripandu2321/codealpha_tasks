@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed"/>
+      <stop offset="100%" style="stop-color:#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="icon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#e0e7ff;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect width="512" height="512" rx="96" ry="96" fill="url(#bg)"/>
+
+  <!-- Graduation cap icon centered -->
+  <!-- Cap base (mortarboard top) -->
+  <polygon points="256,130 420,200 256,270 92,200" fill="url(#icon)" opacity="0.95"/>
+
+  <!-- Cap top square -->
+  <rect x="216" y="110" width="80" height="80" rx="8" fill="url(#icon)" opacity="0" />
+
+  <!-- Left side of cap body -->
+  <path d="M140 215 L140 310 Q140 340 256 355 Q372 340 372 310 L372 215 L256 270 Z" fill="url(#icon)" opacity="0.85"/>
+
+  <!-- Tassel string -->
+  <line x1="420" y1="200" x2="420" y2="290" stroke="white" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="420" cy="300" r="14" fill="white" opacity="0.9"/>
+
+  <!-- Sparkle dots (AI indicator) -->
+  <circle cx="160" cy="390" r="8" fill="white" opacity="0.6"/>
+  <circle cx="256" cy="400" r="10" fill="white" opacity="0.8"/>
+  <circle cx="352" cy="390" r="8" fill="white" opacity="0.6"/>
+</svg>
